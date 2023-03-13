@@ -24,7 +24,7 @@
 1. 메뉴 바에서 [Edit](편집) -> [Preferences](환경설정) -> [Interface]
 2. **Color Theme 항목에서 4단계 색상 중 1개를 적용**★
 3. 프레젠테이션 항목 안에 UI 글꼴 크기에서 크기 조정
-![image](https://user-images.githubusercontent.com/56966606/224610148-2fd164e1-0a00-484a-baa7-0ec0a563ca61.png)
+<img src="https://user-images.githubusercontent.com/56966606/224610148-2fd164e1-0a00-484a-baa7-0ec0a563ca61.png"  width="800">
 
 
 ## 툴박스의 명칭과 사용법
@@ -34,36 +34,40 @@
  1. 툴박스 설정 아이콘을 1초정도 클릭하고 [Edit Toolbar] 선택
  2. 툴 조합 그룹의 가장 자리를 선택 후 움직이면 전체 박스가 움직인다.
 
-![image](https://user-images.githubusercontent.com/56966606/224609998-3b0b4ff5-99f0-49f7-b103-95cb2eeb1891.png)
-
+<img src="https://user-images.githubusercontent.com/56966606/224609998-3b0b4ff5-99f0-49f7-b103-95cb2eeb1891.png"  width="800">
 
 ## 툴의 종류와 기능
 
-![image](https://user-images.githubusercontent.com/56966606/224672742-7b68e3ca-a9d2-40e7-ab0e-22a64f3d4d51.png)
+<img src="https://user-images.githubusercontent.com/56966606/224672742-7b68e3ca-a9d2-40e7-ab0e-22a64f3d4d51.png"  width="700">
+
 * Move Tool(이동 툴) : 오브젝트, 레이어, 가이드 등을 이동
 * Marquee Tool(선택 툴) : 선택 영역 지정 
 * Lasso Tool(올가미 툴) : 드래그한 모양대로 선택 영역 지정
 * Quick Selection Tool : 비슷한 색상 영역을 자동으로 선택
 
-![image](https://user-images.githubusercontent.com/56966606/224673731-7f994d9d-afb8-4da5-b404-ad23cc25071a.png)
+<img src="https://user-images.githubusercontent.com/56966606/224673731-7f994d9d-afb8-4da5-b404-ad23cc25071a.png"  width="700">
+
 * Brush Tool : 채색 도구
 * Stamp Tool(도장 툴) : 선택 영역을 복사 및 도장 찍듯 출력
 * History Brush Tool : 이미지 변경 후 ctrlZ처럼 이점 시점 레이어 그림으로 리턴
 * Erase Tool (지우개 툴) : 이미지 지우기
 
-![image](https://user-images.githubusercontent.com/56966606/224674887-dec3f581-d80b-45c3-aebe-7476f99c537b.png)   
+<img src="https://user-images.githubusercontent.com/56966606/224674887-dec3f581-d80b-45c3-aebe-7476f99c537b.png"  width="700">
+   
 * Gradient Tool : 점진적으로 변하는 혼합색 으로 만듬
 * Blur Tool : 클릭&드래그 흐리게 만듬
 * Dodge Tool : 클릭&드래그 명도를 밝게 조정
 * Pen Tool : 원하는 영역을 세밀하게 선택 조정
 
-![image](https://user-images.githubusercontent.com/56966606/224675879-622b51c1-887c-4e0e-9421-1f228763e5c7.png)   
+<img src="https://user-images.githubusercontent.com/56966606/224675879-622b51c1-887c-4e0e-9421-1f228763e5c7.png"  width="700">
+   
 * Text Tool : 텍스트 입력
 * Path Selection Tool : Path영역을 옮기거나 변형(팬툴로 만든 영역을 Path 라고함)
 * Shape Tool : 벡터이미지 모양을 출력
 * Hand Tool(손 툴) : 드래그하면 손바닦으로 밀며 움직이며 볼 수 있음
 
-![image](https://user-images.githubusercontent.com/56966606/224676729-8451d045-5ffe-456b-bd1c-44ee3b484859.png)
+<img src="https://user-images.githubusercontent.com/56966606/224676729-8451d045-5ffe-456b-bd1c-44ee3b484859.png"  width="700">
+
 * Zoom Tool(돋보기 툴) : 화면 확대 축소
 * Edit Toolbar(툴 박스 설정) : 툴 조합이나 위치 변경
 * **기본 색상 변경**
@@ -84,7 +88,62 @@
 # 2주차 2차시
 
 ## 패널의 종류와 기능
-![image](https://user-images.githubusercontent.com/56966606/224684462-bfcbc848-b20d-4a7d-a6e4-15cbe67fc35c.png)
-![image](https://user-images.githubusercontent.com/56966606/224684654-a7720e05-9b65-4d4e-95d3-39d3626c84a9.png)
-1. Adjustmemts(보정 패널) : 보정 패널에서 아이콘 클릭시 해당 패널의 속성을 보정 가
+<img src="https://user-images.githubusercontent.com/56966606/224684462-bfcbc848-b20d-4a7d-a6e4-15cbe67fc35c.png"  width="700">
 
+1. 3D : 3D효과 설
+2. **Brush Settings(브러시 설정) : 브러시 옵션을 조절하거나 새로운 브러시 등록**
+3. Actions : 반복되는 일련의 과정을 저장하여 반복 노동 없이 빠르게 실행
+4. **Channels : RGBA CMYK를 채널이라하면 색상별 속성정보를 알려줌**
+
+<img src="https://user-images.githubusercontent.com/56966606/224684654-a7720e05-9b65-4d4e-95d3-39d3626c84a9.png"  width="700">
+
+1. **Adjustmemts(보정 패널) : 보정 패널에서 아이콘 클릭시 해당 패널의 속성을 보정 가능**
+3. **Character(문자 패널) : 폰트 종류, 크기, 간격, 비율, 색상 등을 조정**
+4. **Color(색상 패널) : 전경색과 배경색의 색상을 다양한 옵션에 따라 설**
+
+<img src="https://user-images.githubusercontent.com/56966606/224688265-9026d905-9b60-4769-b29b-e5000b1fc8c7.png"  width="700">
+
+1. Glyphs(글리프 패널) : 여러 특수문자를 가져와 사용 가능
+2. Histogram(막대그래프 패널) : 이미지릐 전체적인 색상 톤 구성을 보여
+3. Info(정보 패널) : 특정 부위의 색상, 위치, 크기, 정보 등을 수치로 표시
+4. Layers Compa(레이어 구성 요소) : 각 레이어 정보
+
+<img src="https://user-images.githubusercontent.com/56966606/224689359-a3488333-3216-4c5e-a753-6195ada92ce5.png"  width="700">
+
+1. **Layers(레이어 패널) : 이미지를 레이어로 관리**
+2. Libraies(라이브러리 패널) : 작업에 필요한 색상, 폰트, 이미지 등 여러 소스를 저장하여 필요할 때 클라우드처럼 가져옴
+4. Modifier Keys(수정자 키) : 컨트롤 키들을 누른 채로 고 
+
+<img src="https://user-images.githubusercontent.com/56966606/224691047-50313309-8a67-429b-b9b9-afaf37015082.png"  width="700">
+
+3. **Paragraph(문단 패널) : 문단 스타일 설정 (포스터, 문장 제어)**
+4. **Paragraph Styles(문단 스타일 패널) : 자주 사용하는 문단 스타일 저장**
+
+<img src="https://user-images.githubusercontent.com/56966606/224691955-8485cad4-6071-4d1a-98d6-d2125ef22d24.png"  width="700">
+
+1. **Paths(패스 패널) : 패스를 생성하거나 활용(펜툴을 통해 만든 Path)**
+3. **Styles(스타일 패널) : 유저가 자주사용 하는 스타일을 저장해 오브젝트에 적용**
+4. **Swatches(색상 견본) : 자주 사용하는 색상 팔레트**
+
+## 이미지 불러오기★★★
+
+* 파일>열기 : ctrl + o
+* 파일>고급개체로 열기 : 일반적인 형식이 아닌 ***고급개체형식**으로 불러오기
+* 파일>Bridge에서 찾아보기 : Adobe Bridge 프로그램 실행
+* 파일>Adobe Stock 검색 : Adobe 사이트에서 유료 오브젝트, 에셋등 상점 불러오기
+
+## 눈금자와 안내선★★★
+* **눈금자 표시 : ctrl + R, 편집 > 환경설정 > 단위와 눈금자**
+* **단위 변경 : 눈금자 마우스 우클릭 또는 환경 설정**
+* **안내선 만들기 : 보기 > 새안내선, 보기 > 새안내선, 레이어**
+* **안내선 보이기/가리기 : ctrl + H, 보기 > 표시자**
+* **안내선 잠그기, 안내선 지우기 : 드래그 및 delete, 보기 > 안내선 잠그기, 보기, 지우기**
+
+## 이미지 확대 및 축소하여 보기
+* **돋보기 도구 활용 : [alt]키는 축소 (더블클릭하면 : 실제크기 100%)**
+* **손도구 : 이미지의 보이는 영역을 이동(더블클릭하면 : 화면크기에 맞춰보기)**
+* **회전도구 보기 : 이미지를 회전시켜 볼 수 있음(실제 회전은 아님)**
+* **확대 : [ctrl]&+- & [alt]&마우스 휠**
+* **스페이스바 : 손도구**
+* 보기메뉴 활용 : 100%보기, 화면 크기에 맞춰 조정 가능
+* 내비게이션패널 활용 
